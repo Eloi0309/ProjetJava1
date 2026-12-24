@@ -22,6 +22,7 @@ public class Calcul {
         System.out.println("Ton age ?");
         int age = sc.nextInt();
         Joueur j = new Joueur(nom, age);
+        j.multiplication();
     }
     
 }
